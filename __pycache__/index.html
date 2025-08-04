@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>SecurePass+</title>
+</head>
+<body>
+    <h1>🔐 SecurePass+</h1>
+
+    <form method="POST">
+        <input type="text" name="mot_de_passe" placeholder="Entrer un mot de passe" />
+        <button type="submit" name="analyser">Analyser</button>
+    </form>
+
+    <form method="POST">
+        <input type="number" name="taille" min="12" value="14" />
+        <button type="submit" name="generer">Générer un mot de passe</button>
+    </form>
+
+    {% if resultat %}
+        <p>{{ resultat }}</p>
+    {% endif %}
+
+    {% if mot_genere %}
+        <p>🔑 Mot de passe généré : <strong>{{ mot_genere }}</strong></p>
+    {% endif %}
+</body>
+</html>
